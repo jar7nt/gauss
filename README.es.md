@@ -3,6 +3,8 @@
 Una aplicacion de escritorio sencilla en Python que demuestra el Teorema del Limite Central.
 El script ejecuta M experimentos, cada uno con una muestra de tamano N, y muestra un histograma de las medias.
 
+Ahora la ventana permite definir de forma interactiva el tamano de la muestra y el numero de experimentos, y el grafico muestra estadisticas clave (valores teoricos y muestrales).
+
 ## Requisitos
 - Python 3.x
 - Dependencias de `requirements.txt`

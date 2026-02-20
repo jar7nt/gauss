@@ -3,6 +3,8 @@
 A simple Python desktop app that demonstrates the Central Limit Theorem.
 The script runs M experiments, each with a sample of size N, and shows a histogram of sample means.
 
+The window now lets you interactively set the sample size and number of experiments, and the plot displays key statistics (theoretical and sample values).
+
 ## Requirements
 - Python 3.x
 - Dependencies from `requirements.txt`
